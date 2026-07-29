@@ -14,7 +14,7 @@ Convergence hits two channels at once, exactly as the CFA paper describes:
 We also MEASURE convergence directly (action synchronization) rather than
 assuming the knob worked.
 
-Complete working implementation — read it, run it, understand it.
+Complete working implementation.
 
 Run with: python3 diversity.py   (requires market.py in the same folder)
 """

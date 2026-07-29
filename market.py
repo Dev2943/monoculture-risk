@@ -10,7 +10,7 @@ Layer 1 builds the mechanism and shows a DIVERSE population produces a stable,
 market-like price series — the baseline against which later layers measure the
 fragility that emerges as strategy diversity collapses (monoculture).
 
-Complete working implementation — read it, run it, understand it.
+Complete working implementation.
 
 Run with: python3 market.py
 """
