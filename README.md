@@ -1,5 +1,7 @@
 # Quantifying Monoculture Risk in AI-Driven Markets
 
+**Live demo: [monoculture-risk.vercel.app](https://monoculture-risk.vercel.app/)**: run the agent-based market yourself, turn diversity down, and explore the 630-simulation experiment.
+
 An agent-based simulation that gives computational teeth to one of the central claims in the CFA Institute's *Artificial Intelligence and the Future of Finance: A Framework for Structural Change* (Naqvi, 2026): **cognitive convergence / monoculture risk** — the thesis that as AI makes the same analytical approaches cheaply available across institutions, market participants converge on similar models, their actions correlate, and that correlation erodes the interpretive diversity markets rely on for stability.
 
 The paper argues this conceptually. This project measures it.
@@ -83,4 +85,4 @@ Naqvi, M. (2026). *Artificial Intelligence and the Future of Finance: A Framewor
 
 ## Interactive explainer
 
-`site/` is a static web page that explains this project interactively, with the core calculations ported to JavaScript and checked against the Python/Excel outputs. Run it locally with `cd site && python3 -m http.server 8000`; `vercel.json` deploys it as a static site.
+Live at **[monoculture-risk.vercel.app](https://monoculture-risk.vercel.app/)**. `site/` is a static web page that explains this project interactively, with the core calculations ported to JavaScript and checked against the Python/Excel outputs. Run it locally with `cd site && python3 -m http.server 8000`; `vercel.json` deploys it as a static site.
