@@ -80,3 +80,7 @@ python3 experiment.py    # full experiment (~1-2 min, 630 simulations)
 ## Reference
 
 Naqvi, M. (2026). *Artificial Intelligence and the Future of Finance: A Framework for Structural Change.* CFA Institute Research and Policy Center. The "cognitive convergence" and "monoculture risk" concepts this project operationalizes appear on pp. 8, 12, and 14.
+
+## Interactive explainer
+
+`site/` is a static web page that explains this project interactively, with the core calculations ported to JavaScript and checked against the Python/Excel outputs. Run it locally with `cd site && python3 -m http.server 8000`; `vercel.json` deploys it as a static site.
